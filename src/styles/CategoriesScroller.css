@@ -1,0 +1,49 @@
+.categories-section {
+  margin-top: 3rem;
+  background: #1b2838;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.scroll-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.categories-list {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.category-card {
+  flex: 0 0 auto;
+  width: 900px;             /* much wider */
+  height: 800px;            /* taller blocks */
+  background: linear-gradient(145deg, #2a475e, #1b2838);
+  border-radius: 8px;
+  text-align: center;
+  color: #c6d4df;
+  transition: transform 0.2s ease;
+}
+
+.category-card:hover {
+  transform: scale(1.05);
+}
+
+.category-card img {
+  width: 100%;
+  height: 220px;            /* taller image */
+  object-fit: cover;
+  border-radius: 6px 6px 0 0;
+}
+
+.category-card p {
+  margin: 0.5rem 0;
+  font-size: 1.3rem;        /* bigger text */
+  font-weight: bold;
+  color: #66c0f4;
+}

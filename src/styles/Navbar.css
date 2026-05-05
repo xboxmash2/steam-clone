@@ -1,0 +1,29 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #171a21;
+  padding: 1.5rem 4rem;     /* more padding */
+  color: white;
+}
+
+.logo {
+  font-size: 2.5rem;        /* much bigger logo */
+  font-weight: bold;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 3rem;                /* more spacing between items */
+}
+
+.navbar li {
+  font-size: 1.3rem;        /* larger text */
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.navbar li:hover {
+  color: #66c0f4;
+}

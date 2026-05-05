@@ -1,0 +1,38 @@
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.game-card {
+  background: linear-gradient(145deg, #2a475e, #1b2838);
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.game-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.game-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.game-details {
+  margin-top: 1rem;
+  background: #1b2838;
+  padding: 0.5rem;
+  border-radius: 6px;
+  text-align: left;
+  color: #c6d4df;
+}
+.game-details h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}

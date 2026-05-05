@@ -1,0 +1,68 @@
+/* App.css */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #1b2838;
+  color: #c6d4df;
+}
+
+h2 {
+  color: #66c0f4;
+}
+
+
+.home {
+  display: flex;
+  flex-wrap: wrap;       
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 300px;      
+}
+
+
+
+.sidebar {
+  background: #171a21;
+  padding: 2rem;
+  width: 350px;             /* wider */
+  min-width: 300px;
+  color: #c6d4df;
+  border-radius: 8px;
+  font-size: 1.2rem;        /* larger text */
+}
+
+.sidebar h3 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: #66c0f4;
+}
+
+.sidebar li {
+  margin: 1rem 0;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.sidebar li:hover {
+  color: #66c0f4;
+}
+
+@media (max-width: 900px) {
+  .home {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+  }
+}
+
+.footer {
+  background: #171a21;
+  padding: 1rem;
+  text-align: center;
+  color: #c6d4df;
+}

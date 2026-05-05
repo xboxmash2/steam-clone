@@ -1,0 +1,14 @@
+.hero-carousel {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.hero-carousel img {
+  width: 100%;
+  max-width: 100%;       
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
